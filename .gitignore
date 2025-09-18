@@ -1,0 +1,19 @@
+#python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+my_lang_graph_project
+.venv/
+env/
+venv/
+
+#environment files
+.env
+.env.*
+
+# MacOS
+.DS_Store
+
+#vscode
+.vscode/
